@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPilot</title>
+
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">StudyPilot</div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#add-task">Add Task</a>
+            
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Dashboard -->
+
+        <section id="dashboard" class="hero">
+
+            <div>
+                <p class="welcome">Good morning 👋</p>
+
+                <h1>
+                    What should I<br>
+                    <span>study today?</span>
+                </h1>
+
+                <p class="description">
+                    StudyPilot helps you decide what to study
+                    based on your exams, progress and difficulty.
+                </p>
+
+                <button onclick="generatePlan()">
+                    Generate Today's Plan
+                </button>
+            </div>
+
+            <div class="study-card">
+
+                <h2>Today's Study Time</h2>
+
+                <div class="time">2h 15m</div>
+
+                <p>Recommended study time</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Today's Plan -->
+
+        <section class="section">
+
+            <div class="section-title">
+
+                <div>
+                    <p class="small-title">YOUR PLAN</p>
+                    <h2>Today's Study Plan</h2>
+                </div>
+
+                <span id="planStatus">Ready</span>
+
+            </div>
+
+
+            <div id="studyPlan">
+
+                <div class="task high">
+
+                    <div class="priority">HIGH</div>
+
+                    <div class="task-info">
+
+                        <h3>Operating Systems</h3>
+
+                        <p>Process Scheduling</p>
+
+                    </div>
+
+                    <div class="duration">
+                        60 min
+                    </div>
+
+                </div>
+
+
+                <div class="task medium">
+
+                    <div class="priority">MEDIUM</div>
+
+                    <div class="task-info">
+
+                        <h3>Computer Networks</h3>
+
+                        <p>TCP/IP Protocol Suite</p>
+
+                    </div>
+
+                    <div class="duration">
+                        45 min
+                    </div>
+
+                </div>
+
+
+                <div class="task low">
+
+                    <div class="priority">LOW</div>
+
+                    <div class="task-info">
+
+                        <h3>Database Management</h3>
+
+                        <p>SQL Queries</p>
+
+                    </div>
+
+                    <div class="duration">
+                        30 min
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Add Task -->
+
+        <section id="add-task" class="section">
+
+            <div class="section-title">
+
+                <div>
+                    <p class="small-title">NEW TASK</p>
+                    <h2>Add Study Task</h2>
+                </div>
+
+            </div>
+
+
+            <form id="taskForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label>Subject</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            placeholder="Example: Operating Systems"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Topic</label>
+
+                        <input
+                            type="text"
+                            id="topic"
+                            placeholder="Example: Process Scheduling"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Exam Date</label>
+
+                        <input
+                            type="date"
+                            id="examDate"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Difficulty</label>
+
+                        <select id="difficulty">
+
+                            <option value="1">1 - Easy</option>
+                            <option value="2">2 - Normal</option>
+                            <option value="3">3 - Medium</option>
+                            <option value="4">4 - Hard</option>
+                            <option value="5">5 - Very Hard</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Current Progress (%)</label>
+
+                        <input
+                            type="number"
+                            id="progress"
+                            min="0"
+                            max="100"
+                            value="0"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Study Time (minutes)</label>
+
+                        <input
+                            type="number"
+                            id="studyTime"
+                            min="10"
+                            value="30"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <button type="submit">
+                    Add Study Task
+                </button>
+
+            </form>
+
+        </section>
+
+
+
+    </main>
+
+
+    <footer>
+
+        <p>StudyPilot • Study smarter, not harder.</p>
+        <P>Done by D.S.Yashvaanth</P>
+    </footer>
+
+
+<script src="https://static.zohocdn.com/catalyst/sdk/js/4.0.0/catalystWebSDK.js"></script>
+<script src="main.js"></script>
+</body>
+
+</html>
